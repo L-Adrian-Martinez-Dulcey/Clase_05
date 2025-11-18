@@ -1,0 +1,5 @@
+body{font-family:system-ui,Arial;margin:0;padding:1rem}
+header{background:#222;color:#fff;padding:1rem}
+.gallery{display:flex;gap:0.5rem}
+.gallery img{width:150px;height:100px;object-fit:cover;border:1px solid #ccc}
+form{display:flex;flex-direction:column;gap:0.5rem;max-width:300px}
