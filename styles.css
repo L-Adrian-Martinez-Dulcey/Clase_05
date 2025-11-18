@@ -3,3 +3,11 @@ header{background:#222;color:#fff;padding:1rem}
 .gallery{display:flex;gap:0.5rem}
 .gallery img{width:150px;height:100px;object-fit:cover;border:1px solid #ccc}
 form{display:flex;flex-direction:column;gap:0.5rem;max-width:300px}
+.gallery img {
+  border-radius: 8px;
+  transition: transform 0.2s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
